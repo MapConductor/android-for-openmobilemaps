@@ -65,8 +65,9 @@ class WebMercatorTileLayerConfig(
         //   adb shell setprop log.tag.OmmTileConfig VERBOSE
         // でこのログを生かし、パン時に getTileUrl が呼ばれるか（ネイティブ層の
         // カメラ追跡が生きているか）を LocalTileServer のログと突き合わせる。
-        if (android.util.Log.isLoggable("OmmTileConfig", android.util.Log.VERBOSE)) {
-            android.util.Log.v("OmmTileConfig", "getTileUrl layer=$layerName z=$zoom x=$x y=$y")
+        // JVM の単体テストでは android.util.Log がスタブで投げるので、その場合は黙って続ける。
+        if (runCatching { android.util.Log.isLoggable(TAG, android.util.Log.VERBOSE) }.getOrDefault(false)) {
+            android.util.Log.v(TAG, "getTileUrl layer=$layerName z=$zoom x=$x y=$y")
         }
         val resolvedY = if (scheme == TileScheme.TMS) (1 shl zoom) - 1 - y else y
         return urlTemplate
@@ -112,6 +113,7 @@ class WebMercatorTileLayerConfig(
     override fun getBounds(): RectCoord? = webMercatorBounds()
 
     private companion object {
+        private const val TAG = "OmmTileConfig"
         const val WORLD_WIDTH_METERS = 40_075_016.685_578_49
         const val HALF_WORLD = WORLD_WIDTH_METERS / 2.0
 

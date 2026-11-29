@@ -8,8 +8,6 @@ import com.mapconductor.core.map.AttributionRule
 import com.mapconductor.core.map.MapCameraPosition
 import com.mapconductor.core.map.MapUISettings
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertSame
-import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import android.os.Bundle
@@ -57,7 +55,10 @@ class OpenMobileMapsMapViewSaverTest {
         assertEquals(OpenMobileMapsDesign.OpenTopoMap, restored.mapDesignType)
     }
 
-    private fun assertCommon(restored: com.mapconductor.core.map.MapViewStateInterface<*>, id: String) {
+    private fun assertCommon(
+        restored: com.mapconductor.core.map.MapViewStateInterface<*>,
+        id: String,
+    ) {
         assertEquals(id, restored.id)
         assertEquals(false, restored.uiSettings.rotateGesture)
         assertEquals(false, restored.uiSettings.tiltGesture)

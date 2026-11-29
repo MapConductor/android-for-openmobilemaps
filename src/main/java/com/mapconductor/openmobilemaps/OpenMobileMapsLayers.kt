@@ -149,8 +149,10 @@ class OpenMobileMapsLayers {
     ): LayerInterface = insertInBand(map, layer, polygonTileBand)
 
     /** ポリラインのタイル: ポリラインの帯の一番下（サークルの上、ネイティブのポリラインの下）。 */
-    fun insertCircleTile(map: MapInterface, layer: LayerInterface): LayerInterface =
-        insertInBand(map, layer, circleTileBand)
+    fun insertCircleTile(
+        map: MapInterface,
+        layer: LayerInterface,
+    ): LayerInterface = insertInBand(map, layer, circleTileBand)
 
     fun insertPolylineTile(
         map: MapInterface,
