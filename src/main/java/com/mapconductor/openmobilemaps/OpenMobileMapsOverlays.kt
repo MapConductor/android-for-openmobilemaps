@@ -2,6 +2,7 @@ package com.mapconductor.openmobilemaps
 
 import com.mapconductor.core.ResourceProvider
 import com.mapconductor.core.circle.AbstractCircleOverlayRenderer
+import com.mapconductor.core.circle.CIRCLE_TILE_LAYER_ID
 import com.mapconductor.core.circle.CircleController
 import com.mapconductor.core.circle.CircleEntityInterface
 import com.mapconductor.core.circle.CircleManagerInterface
@@ -26,8 +27,6 @@ import com.mapconductor.core.marker.MarkerManager
 import com.mapconductor.core.marker.MarkerOverlayRendererInterface
 import com.mapconductor.core.polygon.AbstractPolygonOverlayRenderer
 import com.mapconductor.core.polygon.POLYGON_TILE_LAYER_ID
-import com.mapconductor.core.circle.CIRCLE_TILE_LAYER_ID
-import com.mapconductor.core.polyline.POLYLINE_TILE_LAYER_ID
 import com.mapconductor.core.polygon.PolygonController
 import com.mapconductor.core.polygon.PolygonEntityInterface
 import com.mapconductor.core.polygon.PolygonManagerInterface
@@ -36,6 +35,7 @@ import com.mapconductor.core.polygon.ensureClockwiseRing
 import com.mapconductor.core.polygon.ensureCounterClockwise
 import com.mapconductor.core.polygon.unionHoles
 import com.mapconductor.core.polyline.AbstractPolylineOverlayRenderer
+import com.mapconductor.core.polyline.POLYLINE_TILE_LAYER_ID
 import com.mapconductor.core.polyline.PolylineController
 import com.mapconductor.core.polyline.PolylineEntityInterface
 import com.mapconductor.core.polyline.PolylineManagerInterface
