@@ -266,7 +266,6 @@ fun OpenMobileMapsMapView(
                 mapController.setMapClickListener(onMapClick)
                 mapController.setMapLongClickListener(onMapLongClick)
                 mapController.setMapDesignTypeChangeListener(state::onMapDesignTypeChange)
-                cameraRestriction?.let { mapController.setCameraRestriction(it) }
                 mapController.moveCamera(MapCameraPosition.from(state.cameraPosition))
                 state.setController(mapController)
                 holder.mapView.post { mapController.sendInitialCameraUpdate() }
@@ -292,6 +291,7 @@ fun OpenMobileMapsMapView(
             surface.mapView.onPause()
             surface.mapView.onDestroy()
         },
+        cameraRestriction = cameraRestriction,
         content = content,
     )
 }
