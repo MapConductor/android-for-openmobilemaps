@@ -240,7 +240,7 @@ public final class com.mapconductor.openmobilemaps.OpenMobileMapsMapViewSaver ex
   public com.mapconductor.core.map.MapViewStateInterface createState(java.lang.String, android.os.Bundle, com.mapconductor.core.map.MapCameraPosition);
   public java.lang.String getStateId(com.mapconductor.core.map.MapViewStateInterface);
 }
-public final class com.mapconductor.openmobilemaps.OpenMobileMapsMapViewScope extends com.mapconductor.compose.MapViewScope {
+public final class com.mapconductor.openmobilemaps.OpenMobileMapsMapViewScope extends com.mapconductor.core.map.MapViewScope {
   public com.mapconductor.openmobilemaps.OpenMobileMapsMapViewScope();
 }
 public final class com.mapconductor.openmobilemaps.OpenMobileMapsMarkerOverlayRenderer extends com.mapconductor.core.marker.AbstractMarkerOverlayRenderer<com.mapconductor.openmobilemaps.OpenMobileMapsMapViewHolder, io.openmobilemaps.mapscore.shared.map.layers.icon.IconInfoInterface> {
